@@ -17,7 +17,8 @@ Event-driven симулятор (`simulator.py`): векторизованное
 Политика (`PointerAttentionPolicy`): энкодер для всех 4 278 нод, target-model pooling, attention (`q @ k`) + прямой per-node score (`node_score_head`), строгое маскирование невалидных действий
 
 Быстрый старт
-Sanity-прогон симулятора и baseline:
+
+Тестовый прогон симулятора и baseline:
 python run_baseline.py --nodes_csv node_info_df.csv --jobs_csv job_info_df.csv --split val --max_jobs 5000
 
 Обучение:

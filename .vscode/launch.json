@@ -1,0 +1,47 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Baseline: Real CSV (val, 5000 jobs)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_baseline.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "args": [
+                "--nodes_csv", "/home/egor/Загрузки/проект по RL/node_info_df.csv",
+                "--jobs_csv", "/home/egor/Загрузки/проект по RL/job_info_df.csv",
+                "--split", "val",
+                "--policy", "both",
+                "--max_jobs", "5000"
+            ]
+        },
+        {
+            "name": "Baseline: Real CSV (val, FULL split)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_baseline.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "args": [
+                "--nodes_csv", "/home/egor/Загрузки/проект по RL/node_info_df.csv",
+                "--jobs_csv", "/home/egor/Загрузки/проект по RL/job_info_df.csv",
+                "--split", "val",
+                "--policy", "greedy",
+                "--max_jobs", "0"
+            ]
+        },
+        {
+            "name": "Baseline: Synthetic quick test",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_baseline.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "args": [
+                "--synthetic",
+                "--policy", "both"
+            ]
+        }
+    ]
+}
